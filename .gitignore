@@ -1,0 +1,14 @@
+build/
+a.out
+
+linear_test
+load_test
+model_test
+sequential_test
+softmax_test
+tensor_test
+relu_layer_test
+
+matmul
+matmul_benchmark
+parallel
